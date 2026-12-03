@@ -1,11 +1,11 @@
 {
   "status": "BUY",
-  "asOf": "2026-12-02T00:47:42.935Z",
-  "priceUsdPerOz": 3586,
+  "asOf": "2026-12-03T05:57:42.198Z",
+  "priceUsdPerOz": 3656.620117,
   "trailingHighUsdPerOz": 4472.600098,
-  "pctBelowHigh": 0.19822923547232815,
+  "pctBelowHigh": 0.18243973597480342,
   "daysOfHistory": 88,
-  "totalHistoryEntries": 1215,
+  "totalHistoryEntries": 1216,
   "earliestHistoryDate": "1960-01-01",
-  "message": "Spot gold is 19.8% below its 90-day high — historically a reasonable time to add to a position."
+  "message": "Spot gold is 18.2% below its 90-day high — historically a reasonable time to add to a position."
 }
